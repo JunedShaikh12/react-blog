@@ -10,6 +10,7 @@ function Fruit({name}) {
     return (
         <div>
             <h2>This is fruit component....</h2>
+            <h3>This is react test file u[dation to check whether it is working or not...</h3>
            {name}
         </div>
     )

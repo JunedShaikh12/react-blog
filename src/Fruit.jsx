@@ -10,6 +10,7 @@ function Fruit({name}) {
     return (
         <div>
             <h2>This is fruit component....</h2>
+            <h3>to resolve error</h3>
            {name}
         </div>
     )
